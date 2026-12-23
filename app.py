@@ -133,7 +133,7 @@ def load_model():
         model = YOLO('models/best.pt')
         return model
     except Exception as e:
-        st.error()
+        st.error(f"Gagal memuat model: {e}")
         return None
 
 model = load_model()
